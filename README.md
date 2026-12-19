@@ -1,7 +1,7 @@
 # Hola, soy Maximiliano Abel Ojeda 👋
 
 **Analista de IA · Automatización de procesos · Paid Media**
-📍 Las Heras, Mendoza, Argentina (GMT-3) · 🌎 Remoto
+📍 Las Heras, Mendoza, Argentina (GMT-3) · 🌎 Remoto o híbrido
 
 Analizo procesos de negocio para decidir **qué conviene automatizar y con qué herramienta**: modelos de IA por API, cuidando el costo en créditos, o flujos en **n8n self-hosted** sobre servidor propio. Desarrollo sistemas de gestión, APIs y aplicaciones con IA. Más de 10 años en marketing digital; segundo perfil en **Paid Media orientado a ventas**.
 

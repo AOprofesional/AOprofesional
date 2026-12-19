@@ -2,7 +2,7 @@
 
 **Analista de IA · Automatización de procesos · Paid Media**
 
-Las Heras, Mendoza, Argentina (GMT-3) · Remoto, 6 h/día
+Las Heras, Mendoza, Argentina (GMT-3) · Remoto o híbrido, 6 h/día
 ✉️ aoprofesional09@gmail.com · [LinkedIn](https://www.linkedin.com/in/maximiliano-abel-ojeda-067508405) · [GitHub](https://github.com/AOprofesional)
 
 ---
@@ -19,7 +19,7 @@ Analista de IA aplicada a procesos de negocio, con más de 10 años en marketing
 
 ## Experiencia
 
-### CEM – Laboratorio de Soluciones Creativas · Fundador (Remoto)
+### CEM – Laboratorio de Soluciones Creativas · Fundador
 *2026 – Actualidad*
 - Análisis de procesos de clientes e implementación de automatizaciones con IA y n8n.
 - Gestión de Meta Ads con foco en ventas para pymes de Argentina y clientes en Estados Unidos.
