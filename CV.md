@@ -15,6 +15,7 @@ Analista de IA aplicada a procesos de negocio, con más de 10 años en marketing
 
 - **USD 9.000** en ventas para Gabina Llalén Fotografía (EE. UU.): Paid Media + seguimiento por WhatsApp.
 - **9 autos 0 km** vendidos en 1 mes con Paid Media para Martín Núñez (planes 0 km).
+- **ARS 15–30 M por mes** en reservas para Cabañas El Challao, con ARS 3 M/mes en Meta Ads (ROAS 5–10x); hasta ARS 50 M en temporada alta.
 - **≈ ARS 3,5 M** de ganancia neta para Martín ese mes, con campañas y una sesión de grabación.
 
 ## Experiencia
@@ -66,9 +67,11 @@ WebApp instalable en Android con notificaciones push: portal del pasajero (vouch
 ### Dashboard de Instagram con la API oficial de Meta — 2026
 Métricas, comentarios y mensajes directos centralizados en un solo panel.
 
-### Cabañas El Challao, Uspallata · Bot de reservas y automatizaciones con n8n — 6 meses
+### Cabañas El Challao, Uspallata · Bot de reservas, n8n y Meta Ads — 6 meses
 - Bot con IA y n8n que gestiona entre 5 y 10 reservas por día, antes cargadas a mano por el dueño; avisos automáticos al equipo.
-- Resultado: el dueño delegó las reservas en la IA y ganó tiempo para el negocio. Incluyó Paid Media y sitio web.
+- Campañas de Meta Ads a mensajes de WhatsApp: ARS 100.000 por día de inversión (≈ ARS 3 M por mes) que generaban entre ARS 500.000 y 1 M por día en reservas, es decir ARS 15 a 30 M por mes y hasta ARS 50 M en temporada alta (ROAS 5–10x).
+- Las reservas las cerraban 2 operadores de WhatsApp a partir de los mensajes que generaban las campañas.
+- Resultado: el dueño delegó las reservas en la IA y ganó tiempo para el negocio. Incluyó también el sitio web.
 
 ### Chatbot de atención con Kommo CRM vía n8n
 Respuesta automática de consultas y seguimiento de leads.
