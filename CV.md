@@ -2,7 +2,7 @@
 
 **Analista de IA · Automatización de procesos · Paid Media**
 
-Las Heras, Mendoza, Argentina (GMT-3) · Remoto o híbrido, 6 h/día
+Las Heras, Mendoza, Argentina (GMT-3) · Remoto o híbrido · Jornada de 6 u 8 h/día
 ✉️ aoprofesional09@gmail.com · [LinkedIn](https://www.linkedin.com/in/maximiliano-abel-ojeda-067508405) · [GitHub](https://github.com/AOprofesional)
 
 ---
